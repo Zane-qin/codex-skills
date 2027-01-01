@@ -7,6 +7,7 @@ Zane 的可公开 Codex Skill 源码仓库。
 - [BISTU 简洁文献汇报](skills/artifact-template-bistu/)：白底、学校校徽、简短文字和论文原图；内置完整 PPT 模板。使用时输入 `用 $artifact-template-bistu 制作这篇论文的汇报 PPT`。
 
 - [`rent-ops`](skills/rent-ops/)：AI 租房助手，支持房源扫描、评估、去重、地图展示、风险检查和看房准备。
+- [`chibi-sprite-pet`](skills/chibi-sprite-pet/)：2D Q 版精灵图表电子宠物生成与桌宠引擎接入（Seedream 底图与 8 套动作包、抠图归一化、4×8 图集与锚点/特效挂点、单格外科替换、自定义动作接线与多会话安全上线）。使用时输入 `用 $chibi-sprite-pet 帮我捏一个新的 Q 版网页电子宠物`。
 - [PRD Skill 套件](PRD_SKILLS.md)：8 个覆盖通用 PRD、团队规范、专项章节和飞书工作流的 Skill。
 
 ## 安全说明

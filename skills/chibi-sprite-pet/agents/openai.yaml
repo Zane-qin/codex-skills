@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chibi Sprite Pet"
+  short_description: "Generate and integrate 2D chibi sprite-atlas web pets"
+  default_prompt: "Use $chibi-sprite-pet to create or update a 2D chibi sprite-sheet character for our web pet engine."
